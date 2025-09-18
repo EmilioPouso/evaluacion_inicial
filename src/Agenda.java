@@ -20,6 +20,8 @@ public class Agenda {
                 System.out.println(c);
             }
         }
+
+
     }
 
     public void buscarPorNombre(String nombre) {
